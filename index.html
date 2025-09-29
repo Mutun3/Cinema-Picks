@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinema Picks</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main id="site-container">
+    <header id="banner-section">
+      <h1 class="headline">Cinema Favorites</h1>
+    </header>
+
+    <section id="films-section">    
+      <ul class="films-list">
+        <li>
+          <span class="film-title">Inception</span>
+          <button class="btn-update"><i class="fa-solid fa-pen-fancy"></i> Edit</button>
+          <button class="btn-remove">Remove</button>
+        </li>
+        <li>
+          <span class="film-title">The Dark Knight</span>
+          <button class="btn-update"><i class="fa-solid fa-pen-fancy"></i> Edit</button>
+          <button class="btn-remove">Remove</button>
+        </li>
+        <li>
+          <span class="film-title">Interstellar</span>
+          <button class="btn-update"><i class="fa-solid fa-pen-fancy"></i> Edit</button>
+          <button class="btn-remove">Remove</button>
+        </li>
+        <li>
+          <span class="film-title">Avengers: Endgame</span>
+          <button class="btn-update"><i class="fa-solid fa-pen-fancy"></i> Edit</button>
+          <button class="btn-remove">Remove</button>
+        </li>
+        <li>
+          <span class="film-title">Black Panther</span>
+          <button class="btn-update"><i class="fa-solid fa-pen-fancy"></i> Edit</button>
+          <button class="btn-remove">Remove</button>
+        </li>
+      </ul>
+    </section>
+
+    <form id="new-film-form">
+      <input type="text" id="film-input" placeholder="Enter a movie title">
+      <button id="form-submit">Add</button>
+      <button type="button" id="form-cancel" style="display:none;">Cancel</button>
+    </form>
+  </main>
+</body>
+</html>

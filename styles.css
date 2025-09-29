@@ -1,0 +1,134 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("./Images/cinematic photo.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  color: #2c3e50;
+  letter-spacing: 1px;
+}
+
+#site-container {
+  background-color: #f0f4f8;
+  max-width: 960px;
+  margin: 40px auto;
+  border-radius: 6px;
+  padding: 20px;
+  border: 3px solid #2c3e50;
+}
+
+#banner-section {
+  background-color: #1e3d59;
+  padding: 15px;
+  text-align: center;
+  color: #f5b642;
+  border-radius: 6px 6px 0 0;
+}
+
+.headline {
+  font-size: 28px;
+}
+
+#films-section {
+  margin: 30px;
+}
+
+.films-list {
+  list-style: none;
+}
+
+.films-list li {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #ccc;
+  gap: 15px;
+}
+
+.films-list li:hover {
+  border-left: #f39c12 3px solid;
+  background: #ecf0f1;
+}
+
+.film-title {
+  flex: 1;
+  min-width: 200px;
+  font-weight: bold;
+  color: #1e3d59;
+}
+
+/* Buttons */
+.btn-update,
+.btn-remove {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn-update {
+  background-color: #f5b642;
+  color: #1e3d59;
+}
+
+.btn-update:hover {
+  background-color: #1e3d59;
+  color: #fff;
+}
+
+.btn-remove {
+  background-color: #c0392b;
+  color: #fff;
+}
+
+.btn-remove:hover {
+  background-color: #922b21;
+}
+
+/* Form */
+#new-film-form {
+  width: 420px;
+  margin: 30px auto 0;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+#film-input {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  flex: 1;
+}
+
+#form-submit,
+#form-cancel {
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+#form-submit:hover {
+  background: #1e8449;
+}
+
+#form-cancel {
+  background: #7f8c8d;
+}
+
+#form-cancel:hover {
+  background: #2c3e50;
+}
